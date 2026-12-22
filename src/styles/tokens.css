@@ -1,0 +1,21 @@
+﻿:root {
+  font-family: Inter, Pretendard, "Noto Sans KR", "Malgun Gothic", sans-serif;
+  color: #202b26;
+  background: #f5f7f5;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  --ink: #202b26;
+  --muted: #7b8580;
+  --paper: #fff;
+  --canvas: #f5f7f5;
+  --line: #e8ece8;
+  --line-strong: #dce3dd;
+  --green: #267354;
+  --green-dark: #1e5d43;
+  --green-soft: #eaf3ed;
+  --blue: #547ca1;
+  --sand: #ad8050;
+  --lavender: #7d73a7;
+  --radius: 14px;
+  --shadow: 0 5px 22px rgba(29, 54, 40, .035);
+}
